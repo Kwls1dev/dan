@@ -18,7 +18,15 @@
 - **WhatsApp in a Dan window.** Ask for a conversation by name and work from a dedicated chat window without bringing WhatsApp to the foreground. Voice-note sending has been tested with a real account. Attachments and playback reliability are still being validated.
 - **Gmail and Outlook reading.** List unread messages by sender and subject, then choose which one to open. Sending email is out of scope for now. A daily briefing brings together tasks, calendar events, weather, and headlines.
 - **Windows tools and visual work.** Open websites directly in your default browser and use dedicated panels for research and visual output. Image and 3D generation are experimental and depend on the edition and installed models.
-- **A second PC as a client.** Connect to a paired Dan host on the private network instead of installing a second set of models.
+- **A second PC as a client.** Connect to a paired Dan host over Tailscale instead of installing a second set of models.
+
+### See the new workflows in action
+
+| WhatsApp chat window | Unread mail | Default browser |
+| :--: | :--: | :--: |
+| <img src="./demo-whatsapp.gif" width="270" alt="A voice request opens a conversation in Dan's native WhatsApp window"> | <img src="./demo-mail.gif" width="270" alt="Dan opens a list of unread messages with sender and subject"> | <img src="./demo-browser.gif" width="270" alt="Dan opens GitHub directly in the Windows default browser"> |
+
+*Illustrated examples with fictional data. The browser example opens the destination directly, not a search results page.*
 
 ## Editions
 
@@ -26,7 +34,11 @@
 | :-- | :-- | :-- |
 | **Dan Principal** | The full desktop assistant, its tools, integrations, and native windows. | On the host PC, using its configured models and services. |
 | **Dan Lite** | A standalone Windows prototype built around lighter local models. | On the same PC. Experimental image and 3D generation are included in the prototype. |
-| **Dan Client** | Accessing Dan from a second Windows device without keeping local copies of the models. | On the paired Dan host, over the private connection. |
+| **Dan Client** | Accessing Dan from a second Windows device without keeping local copies of the models. | On the paired Dan host, over Tailscale. |
+
+## Remote access: Tailscale is required
+
+All remote access in the Dan ecosystem currently uses **Tailscale**. **Dan Client is not standalone:** keep Dan Principal running as the host, connect both devices to the same tailnet, and pair the Client with the host's private HTTPS endpoint. Inference runs on the host. No other remote connection method is currently supported; alternatives are planned for a future release.
 
 ## Appearances
 
