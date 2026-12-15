@@ -4,14 +4,8 @@
 <h1 align="center">Dan | Personal AI Agent for Windows</h1>
 <p align="center"><strong>Talk to your PC, open the right tool, and keep working from the same desktop.</strong></p>
 <p align="center">
-  <a href="#demo">Demo</a> · <a href="#editions">Editions</a> · <a href="#appearances">Appearances</a> · <a href="#local-models">Local models</a> · <a href="https://github.com/Kwls1dev/dan/releases">Releases</a>
+  <a href="#editions">Editions</a> · <a href="#appearances">Appearances</a> · <a href="#local-models">Local models</a> · <a href="https://github.com/Kwls1dev/dan/releases">Releases</a>
 </p>
-
-## Demo
-
-<p align="center"><img src="./dan-workflow.gif" width="660" alt="Illustrated workflow: open a WhatsApp conversation by voice, review a message, and choose an unread Gmail message."></p>
-
-*Illustrated workflow using fictional messages. The appearance loops below are rendered directly from the app.*
 
 ## What Dan can do
 
@@ -19,14 +13,6 @@
 - **Gmail and Outlook reading.** List unread messages by sender and subject, then choose which one to open. Sending email is out of scope for now. A daily briefing brings together tasks, calendar events, weather, and headlines.
 - **Windows tools and visual work.** Open websites directly in your default browser and use dedicated panels for research and visual output. Image and 3D generation are experimental and depend on the edition and installed models.
 - **A second PC as a client.** Connect to a paired Dan host over Tailscale instead of installing a second set of models.
-
-### See the new workflows in action
-
-| WhatsApp chat window | Unread mail | Default browser |
-| :--: | :--: | :--: |
-| <img src="./demo-whatsapp.gif" width="270" alt="A voice request opens a conversation in Dan's native WhatsApp window"> | <img src="./demo-mail.gif" width="270" alt="Dan opens a list of unread messages with sender and subject"> | <img src="./demo-browser.gif" width="270" alt="Dan opens GitHub directly in the Windows default browser"> |
-
-*Illustrated examples with fictional data. The browser example opens the destination directly, not a search results page.*
 
 ## Editions
 
