@@ -51,12 +51,12 @@ Pin a conversation, then open another to keep both windows visible. Each convers
 | Edition | Best for | Where inference runs |
 | :-- | :-- | :-- |
 | **Dan Principal** | The full desktop assistant, its tools, integrations, and native windows. | On the host PC, using its configured models and services. |
-| **Dan Lite** | A standalone Windows prototype built around lighter local models. | On the same PC. Experimental image and 3D generation are included in the prototype. |
-| **Dan Client** | Accessing Dan from a second Windows device without keeping local copies of the models. | On the paired Dan host, over Tailscale. |
+| **Dan Light** | A standalone Windows prototype built around lighter local models. | On the same PC. Experimental image and 3D generation are included in the prototype. |
+| **Dan Lite (Client)** | Accessing Dan from a second Windows device without keeping local copies of the models. | On the paired Dan host, over Tailscale. |
 
 ## Remote access: Tailscale is required
 
-All remote access in the Dan ecosystem currently uses **Tailscale**. **Dan Client is not standalone:** keep Dan Principal running as the host, connect both devices to the same tailnet, and pair the Client with the host's private HTTPS endpoint. Inference runs on the host. No other remote connection method is currently supported; alternatives are planned for a future release.
+All remote access in the Dan ecosystem currently uses **Tailscale**. **Dan Lite (Client) is not standalone:** keep Dan Principal running as the host, connect both devices to the same tailnet, and pair the Client with the host's private HTTPS endpoint. Inference runs on the host. No other remote connection method is currently supported; alternatives are planned for a future release.
 
 ## Appearances
 
@@ -92,7 +92,7 @@ Dan is built for **Brazilian Portuguese (pt-BR)**. The current desktop interface
 
 The table describes the Windows builds checked for this README, not every hardware or model configuration the app can support.
 
-| Workload | Dan Principal · 0.5.49 host | Dan Lite · 0.1.0 standalone prototype | Dan Client · 0.1.6 QA candidate |
+| Workload | Dan Principal · 0.5.49 host | Dan Light · 0.1.0 standalone prototype | Dan Lite (Client) · 0.1.7 preview |
 | :-- | :-- | :-- | :-- |
 | Chat | Qwen3.5 4B on the verified local host; selectable in settings | Qwen3 1.7B | Uses the paired Principal host |
 | Coordination | Locally trained Devius Coordinator 4B and 9B variants available on the verified host; these are not mandatory defaults | Qwen3 0.6B | Runs on the host |
@@ -102,13 +102,17 @@ The table describes the Windows builds checked for this README, not every hardwa
 | Local speech recognition | Parakeet TDT 0.6B v3 INT8 | Parakeet TDT 0.6B v3 INT8 | No speech model included in this Client candidate |
 | Image generation and 3D | Local FLUX and TripoSR assets present on the verified host; image-to-3D is experimental. Native 3D geometry is a separate rendering path, not a model | Stable Diffusion 1.5 for images and TripoSR for experimental CPU reconstruction | No local image or 3D models included |
 
-**Packaging:** the Principal incremental installer does not include model weights. Its models are installed or configured on the host. The standalone Lite prototype packages its runtime and weights together. The Client contains **no local model weights** and relies on a running Principal host over **Tailscale**. SNN is an experimental observer, not the chat model or a required inference backend.
+**Packaging:** the Principal incremental installer does not include model weights. Its models are installed or configured on the host. The standalone Light prototype packages its runtime and weights together. The Client contains **no local model weights** and relies on a running Principal host over **Tailscale**. SNN is an experimental observer, not the chat model or a required inference backend.
 
 
 
 ## Release status
 
-Public installers and corresponding source packages are being prepared for [GitHub Releases](https://github.com/Kwls1dev/dan/releases). This page documents the project, not a completed rollout. Existing installations stay on their current update channel until migration is verified.
+- **Dan Lite 0.1.7 (remote Client)** is available as a [Windows x64 preview](https://github.com/Kwls1dev/dan/releases/tag/dan-lite-v0.1.7). Download the installer manually for the first migration. New builds check the [signed Lite update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-lite). Use the explicitly named corresponding-source ZIP attached to the release, not the automatically generated repository archive.
+- **Dan Light** (standalone) is being prepared for a separate update channel. Do not install the Lite Client package over standalone Light.
+- **Dan Principal** remains on its current update channel while the corresponding source and redistribution review are completed.
+
+
 
 ---
 
