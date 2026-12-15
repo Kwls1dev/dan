@@ -14,6 +14,12 @@
 - **Windows tools and visual work.** Open websites directly in your default browser and use dedicated panels for research and visual output. Image and 3D generation are experimental and depend on the edition and installed models.
 - **A second PC as a client.** Connect to a paired Dan host over Tailscale instead of installing a second set of models.
 
+### Desktop demo · Unread email
+
+<p align="center"><img src="./desktop-inbox.gif" width="850" alt="Live Windows recording: the Dan nanobot pyramid animates while Dan opens unread messages and displays the first selected email."></p>
+
+*Captured from the running Windows app with a seeded test inbox. The unread list and message viewer are Dan's real desktop windows.*
+
 ## Editions
 
 | Edition | Best for | Where inference runs |
@@ -37,6 +43,10 @@ Dan's blue nanobot pyramid leads the visual identity. The other looks are select
 | Symbiont | Classic Orb |
 | :--: | :--: |
 | <img src="./symbiont.gif" width="205" alt="Animated symbiont"> | <img src="./orbe.gif" width="205" alt="Animated classic orb"> |
+
+## SNN Brain · Research preview
+
+Dan includes an experimental **spiking neural network (SNN) observer**. Its interactive map visualizes activity from locally observed requests and lets you replay individual steps. The observer does not execute actions or replace the assistant’s normal decision path. The feature is in development.
 
 ## Local models
 
