@@ -14,6 +14,12 @@
 - **Windows tools and visual work.** Open websites directly in your default browser and use dedicated panels for research and visual output. Image and 3D generation are experimental and depend on the edition and installed models.
 - **A second PC as a client.** Connect to a paired Dan host over Tailscale instead of installing a second set of models.
 
+### Desktop demo · Multiple WhatsApp conversations
+
+<p align="center"><img src="./desktop-whatsapp-multi.gif" width="900" alt="Dan opens a second native WhatsApp conversation beside a pinned first conversation. Both chats have their own reply fields."></p>
+
+Pin a conversation, then open another to keep both windows visible. Each conversation has its own composer, so you can choose where to reply. The recording uses two fictional contacts and does not send messages to WhatsApp.
+
 ### Desktop demo · Unread email
 
 <p align="center"><img src="./desktop-inbox.gif" width="850" alt="Live Windows recording: the Dan nanobot pyramid animates while Dan opens unread messages and displays the first selected email."></p>
@@ -63,9 +69,19 @@ Dan's blue nanobot pyramid leads the visual identity. The other looks are select
 | :--: | :--: |
 | <img src="./symbiont.gif" width="205" alt="Animated symbiont"> | <img src="./orbe.gif" width="205" alt="Animated classic orb"> |
 
+### Constellation · Three ways to browse the same data
+
+<p align="center"><img src="./desktop-constellations.gif" width="910" alt="Live desktop recording of Dan opening the Constellation as Nanobots, Classic Orb, and Supernova in sequence."></p>
+
+Double-click the desktop companion to explore memories, skills, and tools. The Nanobot pyramid opens layered planes; the Classic Orb uses orbital rings; Supernova draws a spiral galaxy. Each view shows the same entries. The recording uses one isolated profile for all three appearances.
+
 ## SNN Brain · Research preview
 
 Dan includes an experimental **spiking neural network (SNN) observer**. Its interactive map visualizes activity from locally observed requests and lets you replay individual steps. The observer does not execute actions or replace the assistant’s normal decision path. The feature is in development.
+
+<p align="center"><img src="./desktop-snn.gif" width="570" alt="Real Dan Windows panel replaying one observation through the colored 3D SNN brain and its 12-step timeline."></p>
+
+*Captured from Dan's experimental desktop panel with synthetic requests passed through the real local observer. The example demonstrates replay and abstention, not an action performed by the SNN.*
 
 ## Local models
 
