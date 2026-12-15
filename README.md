@@ -3,6 +3,7 @@
 </p>
 <h1 align="center">Dan | Personal AI Agent for Windows</h1>
 <p align="center"><strong>Talk to your PC, open the right tool, and keep working from the same desktop.</strong></p>
+<p align="center">Created by <strong>Kaique Wilson</strong> · <a href="https://www.linkedin.com/in/kwls-dev/">LinkedIn</a></p>
 <p align="center">
   <a href="#constellation--three-ways-to-browse-the-same-data">Constellation GIF</a> · <a href="#snn-brain--research-preview">SNN Brain GIF</a> · <a href="#editions">Editions</a> · <a href="#appearances">Appearances</a> · <a href="#local-models">Local models</a> · <a href="https://github.com/Kwls1dev/dan/releases">Releases</a>
 </p>
