@@ -5,7 +5,7 @@
 <p align="center"><strong>Talk to your PC, open the right tool, and keep working from the same desktop.</strong></p>
 <p align="center">Created by <strong>Kaique Wilson</strong> · <a href="https://www.linkedin.com/in/kwls-dev/">LinkedIn</a></p>
 <p align="center">
-  <a href="#constellation--three-ways-to-browse-the-same-data">Constellation GIF</a> · <a href="#snn-brain--research-preview">SNN Brain GIF</a> · <a href="#editions">Editions</a> · <a href="#appearances">Appearances</a> · <a href="#local-models">Local models</a> · <a href="https://github.com/Kwls1dev/dan/releases">Releases</a>
+  <a href="#constellation--three-ways-to-browse-the-same-data">Constellation GIF</a> · <a href="#snn-brain--research-preview">SNN Brain GIF</a> · <a href="#editions">Editions</a> · <a href="#appearances">Appearances</a> · <a href="#models-by-edition">Models by edition</a> · <a href="https://github.com/Kwls1dev/dan/releases">Releases</a>
 </p>
 
 ## What Dan can do
@@ -88,16 +88,23 @@ Dan includes an experimental **spiking neural network (SNN) observer**. Its inte
 
 Dan is built for **Brazilian Portuguese (pt-BR)**. The current desktop interface, tool windows, and voice-command flows are designed around pt-BR. Additional interface languages, selectable in the settings panel, are planned.
 
-## Local models
+## Models by edition
 
-The **Lite prototype** uses these model families. Principal configurations may differ. Client uses its host's models.
+The table describes the Windows builds checked for this README, not every hardware or model configuration the app can support.
 
-| Workload | Model family |
-| :-- | :-- |
-| Chat and coordination | Qwen3 1.7B and Qwen3 0.6B |
-| Vision and code | Qwen3-VL 2B and Qwen2.5-Coder 1.5B |
-| Memory and speech recognition | EmbeddingGemma and Parakeet INT8 |
-| Image generation and 3D reconstruction | Stable Diffusion 1.5 and TripoSR (experimental) |
+| Workload | Dan Principal · 0.5.49 host | Dan Lite · 0.1.0 standalone prototype | Dan Client · 0.1.6 QA candidate |
+| :-- | :-- | :-- | :-- |
+| Chat | Qwen3.5 4B on the verified local host; selectable in settings | Qwen3 1.7B | Uses the paired Principal host |
+| Coordination | Locally trained Devius Coordinator 4B and 9B variants available on the verified host; these are not mandatory defaults | Qwen3 0.6B | Runs on the host |
+| Vision | Qwen3-VL 4B Instruct | Qwen3-VL 2B | Runs on the host |
+| Code and writing | Qwen2.5-Coder 7B for code; Qwen2.5 7B Instruct available for writing | Qwen2.5-Coder 1.5B | Runs on the host |
+| Memory embeddings | EmbeddingGemma | EmbeddingGemma | Runs on the host |
+| Local speech recognition | Parakeet TDT 0.6B v3 INT8 | Parakeet TDT 0.6B v3 INT8 | No speech model included in this Client candidate |
+| Image generation and 3D | Local FLUX and TripoSR assets present on the verified host; image-to-3D is experimental. Native 3D geometry is a separate rendering path, not a model | Stable Diffusion 1.5 for images and TripoSR for experimental CPU reconstruction | No local image or 3D models included |
+
+**Packaging:** the Principal incremental installer does not include model weights. Its models are installed or configured on the host. The standalone Lite prototype packages its runtime and weights together. The Client contains **no local model weights** and relies on a running Principal host over **Tailscale**. SNN is an experimental observer, not the chat model or a required inference backend.
+
+
 
 ## Release status
 
