@@ -109,7 +109,7 @@ The table describes the Windows builds checked for this README, not every hardwa
 ## Release status
 
 - **Dan Lite 0.1.7 (remote Client)** is available as a [Windows x64 preview](https://github.com/Kwls1dev/dan/releases/tag/dan-lite-v0.1.7). Download the installer manually for the first migration. New builds check the [signed Lite update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-lite). Use the explicitly named corresponding-source ZIP attached to the release, not the automatically generated repository archive.
-- **Dan Light** (standalone) is being prepared for a separate update channel. Do not install the Lite Client package over standalone Light.
+- **Dan Light** (standalone) is not available on GitHub Releases yet. Its separate channel is on hold pending the runtime source and dependency review. Do not install the Lite Client package over standalone Light.
 - **Dan Principal** remains on its current update channel while the corresponding source and redistribution review are completed.
 
 
