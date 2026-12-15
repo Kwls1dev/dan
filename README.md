@@ -83,6 +83,10 @@ Dan includes an experimental **spiking neural network (SNN) observer**. Its inte
 
 *Captured from Dan's experimental desktop panel with synthetic requests passed through the real local observer. The example demonstrates replay and abstention, not an action performed by the SNN.*
 
+## Language
+
+Dan is built for **Brazilian Portuguese (pt-BR)**. The current desktop interface, tool windows, and voice-command flows are designed around pt-BR. Additional interface languages, selectable in the settings panel, are planned.
+
 ## Local models
 
 The **Lite prototype** uses these model families. Principal configurations may differ. Client uses its host's models.
