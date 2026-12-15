@@ -1,57 +1,60 @@
 <p align="center">
-  <img src="./dan-hero.png" width="260" alt="Dan: pirâmide de nanobots em pixel art azul">
+  <img src="./dan-hero.png" width="248" alt="Dan, a blue pixel-art pyramid made of nanobots">
 </p>
-<h1 align="center">Dan | Agente pessoal de IA para Windows</h1>
-<p align="center"><strong>Uma interface em pixel art para conversar, criar e executar tarefas no computador.</strong></p>
+<h1 align="center">Dan | Personal AI Agent for Windows</h1>
+<p align="center"><strong>Talk to your PC, open the right tool, and keep working from the same desktop.</strong></p>
 <p align="center">
-  <a href="#edições">Edições</a> · <a href="#em-destaque">Em destaque</a> · <a href="#aparências">Aparências</a> · <a href="https://github.com/Kwls1dev/dan/releases">Releases</a>
+  <a href="#demo">Demo</a> · <a href="#editions">Editions</a> · <a href="#appearances">Appearances</a> · <a href="#local-models">Local models</a> · <a href="https://github.com/Kwls1dev/dan/releases">Releases</a>
 </p>
 
-## Edições
+## Demo
 
-| Edição | Para quem | Onde roda a IA |
+<p align="center"><img src="./dan-workflow.gif" width="660" alt="Illustrated workflow: open a WhatsApp conversation by voice, review a message, and choose an unread Gmail message."></p>
+
+*Illustrated workflow using fictional messages. The appearance loops below are rendered directly from the app.*
+
+## What Dan can do
+
+- **WhatsApp in a Dan window.** Ask for a conversation by name and work from a dedicated chat window without bringing WhatsApp to the foreground. Voice-note sending has been tested with a real account. Attachments and playback reliability are still being validated.
+- **Gmail and Outlook reading.** List unread messages by sender and subject, then choose which one to open. Sending email is out of scope for now. A daily briefing brings together tasks, calendar events, weather, and headlines.
+- **Windows tools and visual work.** Open websites directly in your default browser and use dedicated panels for research and visual output. Image and 3D generation are experimental and depend on the edition and installed models.
+- **A second PC as a client.** Connect to a paired Dan host on the private network instead of installing a second set of models.
+
+## Editions
+
+| Edition | Best for | Where inference runs |
 | :-- | :-- | :-- |
-| **Dan Principal** | Quem quer o assistente completo no PC principal, com ferramentas, integrações e janelas próprias. | No PC principal, com os modelos e serviços configurados. |
-| **Dan Lite** | Quem quer uma edição Windows independente, voltada a modelos locais mais leves. | No próprio PC. O protótipo também inclui geração experimental de imagem e 3D. |
-| **Dan Client** | Quem quer acessar o Dan de outro Windows sem instalar os modelos nessa máquina. | No Dan Principal, via conexão privada pareada. |
+| **Dan Principal** | The full desktop assistant, its tools, integrations, and native windows. | On the host PC, using its configured models and services. |
+| **Dan Lite** | A standalone Windows prototype built around lighter local models. | On the same PC. Experimental image and 3D generation are included in the prototype. |
+| **Dan Client** | Accessing Dan from a second Windows device without keeping local copies of the models. | On the paired Dan host, over the private connection. |
 
-> Este repositório está sendo preparado para receber o código e os instaladores. Uma função em desenvolvimento não é garantia de que já exista uma release pública.
+## Appearances
 
-## Em destaque
+Dan's blue nanobot pyramid leads the visual identity. The other looks are selectable in the desktop build.
 
-- **WhatsApp na janela do Dan.** Abra a conversa pelo nome e acompanhe o histórico numa janela com o visual do Dan, sem trazer o WhatsApp à frente. A gravação de mensagem de voz já teve teste real de envio. Anexos e estabilidade da reprodução de áudio ainda estão em validação.
-- **Secretária digital.** Gmail e Outlook em modo de leitura. O Dan lista remetente e assunto dos não lidos para você escolher o que abrir. O resumo reúne compromissos, tarefas, previsão e manchetes.
-- **Ferramentas na área de trabalho.** Use janelas do Dan para pesquisas e visualizações. A geração de imagens e objetos 3D é experimental e depende da edição e dos modelos instalados.
-- **Abertura direta de sites.** A rota para sites comuns usa o navegador padrão do Windows, sem substituir a janela dedicada às integrações.
-- **Acesso remoto pelo Client.** Um Windows secundário usa o Dan Principal como servidor. Pareamento e permissões são separados por dispositivo.
-
-## Aparências
-
-Os GIFs abaixo foram gerados com os renderizadores reais do Dan, sem capturar dados do desktop.
-
-| Dan · Nanobots | Supernova | Grimório |
+| Dan · Nanobots | Supernova | Grimoire |
 | :--: | :--: | :--: |
-| <img src="./dan.gif" width="210" alt="Pirâmide de nanobots animada"> | <img src="./supernova.gif" width="210" alt="Galáxia em pixels animada"> | <img src="./grimorio.gif" width="210" alt="Grimório vivo animado"> |
+| <img src="./dan.gif" width="205" alt="Rotating nanobot pyramid"> | <img src="./supernova.gif" width="205" alt="Animated pixel galaxy"> | <img src="./grimorio.gif" width="205" alt="Animated living grimoire"> |
 
-| Simbionte | Orbe clássico |
+| Symbiont | Classic Orb |
 | :--: | :--: |
-| <img src="./symbiont.gif" width="210" alt="Simbionte animado"> | <img src="./orbe.gif" width="210" alt="Orbe clássico animado"> |
+| <img src="./symbiont.gif" width="205" alt="Animated symbiont"> | <img src="./orbe.gif" width="205" alt="Animated classic orb"> |
 
-## Modelos do protótipo Lite
+## Local models
 
-| Função | Família |
+The **Lite prototype** uses these model families. Principal configurations may differ. Client uses its host's models.
+
+| Workload | Model family |
 | :-- | :-- |
-| Conversa e coordenação | Qwen3 1.7B e Qwen3 0.6B |
-| Visão e código | Qwen3-VL 2B e Qwen2.5-Coder 1.5B |
-| Memória e reconhecimento de voz | EmbeddingGemma e Parakeet INT8 |
-| Imagem e reconstrução 3D | Stable Diffusion 1.5 e TripoSR, experimentais |
+| Chat and coordination | Qwen3 1.7B and Qwen3 0.6B |
+| Vision and code | Qwen3-VL 2B and Qwen2.5-Coder 1.5B |
+| Memory and speech recognition | EmbeddingGemma and Parakeet INT8 |
+| Image generation and 3D reconstruction | Stable Diffusion 1.5 and TripoSR (experimental) |
 
-O Principal pode usar outras configurações. O Client usa os modelos do Principal; não mantém uma cópia própria dos pesos.
+## Release status
 
-## Atualizações
-
-O destino das novas versões é o [GitHub Releases](https://github.com/Kwls1dev/dan/releases). Cada edição terá seus próprios pacotes e notas. O canal atual continua ativo até a migração ser validada.
+Public installers and corresponding source packages are being prepared for [GitHub Releases](https://github.com/Kwls1dev/dan/releases). This page documents the project, not a completed rollout. Existing installations stay on their current update channel until migration is verified.
 
 ---
 
-<sub>**Créditos e licença:** [EricTechPro](https://github.com/EricTechPro) é o criador do código original do [Jarvis](https://github.com/EricTechPro/jarvis). Dan é uma distribuição modificada e independente, não uma versão oficial do Jarvis. O código derivado está sob [GNU AGPL-3.0](./LICENSE); componentes de terceiros mantêm suas licenças.</sub>
+<sub>**Credits and license.** [EricTechPro](https://github.com/EricTechPro) created the original [Jarvis](https://github.com/EricTechPro/jarvis) code. Dan is an independent, modified distribution of Jarvis, not an official Jarvis release. Covered derivative code is licensed under the [GNU AGPL-3.0](./LICENSE); third-party components retain their own licenses.</sub>
