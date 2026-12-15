@@ -102,14 +102,14 @@ The table describes the Windows builds checked for this README, not every hardwa
 | Local speech recognition | Parakeet TDT 0.6B v3 INT8 | Parakeet TDT 0.6B v3 INT8 | No speech model included in this Client candidate |
 | Image generation and 3D | Local FLUX and TripoSR assets present on the verified host; image-to-3D is experimental. Native 3D geometry is a separate rendering path, not a model | Stable Diffusion 1.5 for images and TripoSR for experimental CPU reconstruction | No local image or 3D models included |
 
-**Packaging:** the Principal incremental installer does not include model weights. Its models are installed or configured on the host. The standalone Light prototype packages its runtime and weights together. The Client contains **no local model weights** and relies on a running Principal host over **Tailscale**. SNN is an experimental observer, not the chat model or a required inference backend.
+**Packaging:** the Principal incremental installer does not include model weights. Its models are installed or configured on the host. The models listed for Light describe the older 0.1.0 prototype. The downloadable portable preview does not bundle models or runtimes. The Client contains **no local model weights** and relies on a running Principal host over **Tailscale**. SNN is an experimental observer, not the chat model or a required inference backend.
 
 
 
 ## Release status
 
 - **Dan Lite 0.1.7 (remote Client)** is available as a [Windows x64 preview](https://github.com/Kwls1dev/dan/releases/tag/dan-lite-v0.1.7). Download the installer manually for the first migration. New builds check the [signed Lite update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-lite). Use the explicitly named corresponding-source ZIP attached to the release, not the automatically generated repository archive.
-- **Dan Light** (standalone) is not available on GitHub Releases yet. Its separate channel is on hold pending the runtime source and dependency review. Do not install the Lite Client package over standalone Light.
+- **Dan Light 0.1.1** (standalone) is available as a [portable Windows prototype preview](https://github.com/Kwls1dev/dan/releases/tag/dan-light-v0.1.1-preview.1) with matching source. It tests local chat and needs your own Node.js, Ollama and Qwen models. No installer, auto-updater, model weights, or media runtimes are included. This is not an upgrade for an existing Light install.
 - **Dan Principal** remains on its current update channel while the corresponding source and redistribution review are completed.
 
 
