@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./dan-hero.png" width="248" alt="Dan, a blue pixel-art pyramid made of nanobots">
+  <img src="./dan.gif" width="248" alt="Dan, a blue pixel-art pyramid made of nanobots">
 </p>
 <h1 align="center">Dan | Personal AI Agent for Windows</h1>
 <p align="center"><strong>Talk to your PC, open the right tool, and keep working from the same desktop.</strong></p>
