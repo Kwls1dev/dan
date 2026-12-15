@@ -20,6 +20,25 @@
 
 *Captured from the running Windows app with a seeded test inbox. The unread list and message viewer are Dan's real desktop windows.*
 
+## What Dan adds to Jarvis
+
+**New in Dan:** native WhatsApp chat windows, a read-only Gmail and Outlook inbox, a daily secretary briefing, and the experimental SNN observer.
+
+**Reworked in Dan:** the desktop study workflow, calculations and chart rendering, screen selection, and local visual generation. These tools can run on-device with a local configuration. A feature that fetches current web data or uses a selected cloud model still requires a connection. Screen selection itself is captured locally; where a subsequent analysis runs depends on the selected model.
+
+### Desktop demo · Local color 3D
+
+<p align="center"><img src="./desktop-color-3d.gif" width="850" alt="Real Windows recording of Dan rendering and rotating a red cube, blue sphere and yellow cone in a native 3D window."></p>
+
+*This geometric scene is generated and rendered by Dan on-device, without Gemini. The separate local image-to-3D pipeline is experimental and is not what this clip demonstrates.*
+
+
+### Desktop demo · Local charts
+
+<p align="center"><img src="./desktop-chart.gif" width="850" alt="A live Dan desktop recording showing a bar chart generated from January 12, February 19, March 15, and April 23."></p>
+
+*The bar chart uses the four values supplied in the request. This example does not fetch external data.*
+
 ## Editions
 
 | Edition | Best for | Where inference runs |
