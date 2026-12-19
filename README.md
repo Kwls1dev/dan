@@ -108,9 +108,9 @@ The table describes the Windows builds checked for this README, not every hardwa
 
 ## Release status
 
-- **Dan Lite 0.1.7 (remote Client)** is available as a [Windows x64 preview](https://github.com/Kwls1dev/dan/releases/tag/dan-lite-v0.1.7). Download the installer manually for the first migration. New builds check the [signed Lite update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-lite). Use the explicitly named corresponding-source ZIP attached to the release, not the automatically generated repository archive.
-- **Dan Light 0.1.1** (standalone) is available as a [portable Windows prototype preview](https://github.com/Kwls1dev/dan/releases/tag/dan-light-v0.1.1-preview.1) with matching source. It tests local chat and needs your own Node.js, Ollama and Qwen models. No installer, auto-updater, model weights, or media runtimes are included. This is not an upgrade for an existing Light install.
-- **Dan Principal** remains on its current update channel while the corresponding source and redistribution review are completed.
+- **Dan Lite 0.1.8** · Remote Windows client for a paired Dan host over Tailscale. [Signed update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-lite) · [Release and downloads](https://github.com/Kwls1dev/dan/releases/tag/dan-lite-v0.1.8)
+- **Dan Light 0.1.2 Preview 1** · Standalone Windows edition. Check the release notes for local runtime requirements · [Release and downloads](https://github.com/Kwls1dev/dan/releases/tag/dan-light-v0.1.2-preview.1)
+- **Dan Principal 0.5.62** · Windows host and desktop assistant. [Signed update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-principal) · [Release and downloads](https://github.com/Kwls1dev/dan/releases/tag/dan-principal-v0.5.62)
 
 
 
