@@ -1,0 +1,78 @@
+name: Sync Release status
+on:
+  release:
+    types: [published, edited, released, unpublished, deleted]
+  workflow_dispatch:
+  schedule:
+    - cron: '27 6 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: dan-release-status
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sync README from published release tags
+        shell: python
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          import base64, json, os, re, urllib.request
+          
+          repo = os.environ["GITHUB_REPOSITORY"]
+          def api(path, data=None):
+              req = urllib.request.Request(
+                  "https://api.github.com/repos/" + repo + path,
+                  data=json.dumps(data).encode() if data else None,
+                  headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                           "Accept": "application/vnd.github+json"},
+                  method="PUT" if data else "GET")
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  return json.load(response)
+          
+          latest = {}
+          page = 1
+          while True:
+              rows = api(f"/releases?per_page=100&page={page}")
+              for row in rows:
+                  tag = row["tag_name"]
+                  m = re.fullmatch(r"dan-(lite|light|principal)-v(\d+)\.(\d+)\.(\d+)(?:-preview\.(\d+))?", tag)
+                  if not m or row["draft"] or not row["published_at"]:
+                      continue
+                  edition = m[1]
+                  key = (int(m[2]), int(m[3]), int(m[4]), m[5] is None, int(m[5] or 0))
+                  if edition not in latest or key > latest[edition][0]:
+                      latest[edition] = (key, tag)
+              if len(rows) < 100:
+                  break
+              page += 1
+          
+          def line(edition, title, description):
+              tag = latest[edition][1]
+              version = tag.split("-v", 1)[1].replace("-preview.", " Preview ")
+              return f"- **Dan {title} {version}** · {description} · [Release and downloads](https://github.com/{repo}/releases/tag/{tag})"
+          
+          lines = [
+              line("lite", "Lite", "Remote Windows client for a paired Dan host over Tailscale. [Signed update channel](https://github.com/" + repo + "/releases/tag/updates-lite)"),
+              line("light", "Light", "Standalone Windows edition. Check the release notes for local runtime requirements"),
+              line("principal", "Principal", "Windows host and desktop assistant. [Signed update channel](https://github.com/" + repo + "/releases/tag/updates-principal)"),
+          ]
+          print(*lines, sep="\n")
+          doc = api("/contents/README.md?ref=main")
+          old = base64.b64decode(doc["content"]).decode("utf-8")
+          section = old.split("## Release status", 1)[1]
+          for name, replacement in zip(("Lite", "Light", "Principal"), lines):
+              section, count = re.subn(r"(?m)^- \*\*Dan " + name + r"\b[^\r\n]*", replacement, section)
+              if count != 1:
+                  raise RuntimeError("Check the Release status section for " + name)
+          new = old.split("## Release status", 1)[0] + "## Release status" + section
+          if old != new:
+              result = api("/contents/README.md", {"branch": "main", "sha": doc["sha"],
+                  "message": "Sync Release status with published Dan versions",
+                  "content": base64.b64encode(new.encode()).decode()})
+              print(result["commit"]["html_url"])
+          else:
+              print("Release status is current.")
