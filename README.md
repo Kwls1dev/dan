@@ -108,7 +108,7 @@ The table describes the Windows builds checked for this README, not every hardwa
 
 ## Release status
 
-- **Dan Lite 0.1.37** · Remote Windows client for a paired Dan host over Tailscale. [Signed update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-lite) · [Release and downloads](https://github.com/Kwls1dev/dan/releases/tag/dan-lite-v0.1.37)
+- **Dan Lite 0.1.38** · Remote Windows client for a paired Dan host over Tailscale. [Signed update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-lite) · [Release and downloads](https://github.com/Kwls1dev/dan/releases/tag/dan-lite-v0.1.38)
 - **Dan Light 0.1.4** · Standalone Windows edition. Check the release notes for local runtime requirements · [Release and downloads](https://github.com/Kwls1dev/dan/releases/tag/dan-light-v0.1.4)
 - **Dan Principal 0.5.64** · Windows host and desktop assistant. [Signed update channel](https://github.com/Kwls1dev/dan/releases/tag/updates-principal) · [Release and downloads](https://github.com/Kwls1dev/dan/releases/tag/dan-principal-v0.5.64)
 
